@@ -1,0 +1,6 @@
+{
+  "name": "Premium Art Gallery",
+  "description": "A curated luxury art gallery exhibiting modern, classical, and abstract masterpieces. Discover and acquire exclusive fine art.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
